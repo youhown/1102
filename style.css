@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: min(0.184vw, 0.35vh);
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #0d0d12;
+    font-family: sans-serif;
+    word-break: keep-all;
+}
+
+.전체 {
+    position: relative;
+    flex: none;
+    width: 543rem;
+    height: 285rem;
+}
+
+h1 {
+    position: absolute;
+    left: 6rem;
+    top: 6rem;
+    font-size: 12rem;
+    color: #ffffff;
+    rotate: -2deg;
+}
+
+ol, ul, dl {
+    position: absolute;
+    border: 2px dashed var(--c);
+    border-radius: 50%;
+    list-style: none;
+}
+
+ol::before, ul::before, dl::before {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    font-size: 8rem;
+    font-weight: 800;
+    color: var(--c);
+    text-shadow: 0 0 12px var(--c);
+}
+
+li, dl div {
+    position: absolute;
+    padding: 1rem;
+    font-size: 4rem;
+    line-height: 1.35;
+    text-align: center;
+    color: #d8d8d8;
+}
+
+li:hover, dl div:hover {
+    scale: 1.4;
+    z-index: 1;
+    background: #0d0d12;
+}
+
+b, dd {
+    color: var(--c);
+}
+
+dt, dd {
+    display: inline;
+}
+
+.a { --c: #ff3cac; left: 348rem; top: -16rem; width: 206rem; height: 206rem; }
+.a::before { content: "학교와 사람"; }
+.a li:nth-child(1) { left: 85rem; top: 39rem; width: 40rem; rotate: -1deg; }
+.a li:nth-child(2) { left: 111rem; top: 19rem; width: 32rem; rotate: 1deg; }
+.a li:nth-child(3) { left: 127rem; top: 44rem; width: 28rem; rotate: 1deg; }
+.a li:nth-child(4) { left: 156rem; top: 48rem; width: 36rem; }
+.a li:nth-child(5) { left: 151rem; top: 74rem; width: 28rem; rotate: 1deg; }
+.a li:nth-child(6) { left: 149rem; top: 97rem; width: 43rem; rotate: -1deg; }
+.a li:nth-child(7) { left: 149rem; top: 114rem; width: 32rem; rotate: 1deg; }
+.a li:nth-child(8) { left: 159rem; top: 149rem; width: 33rem; rotate: 2deg; }
+.a li:nth-child(9) { left: 124rem; top: 147rem; width: 33rem; rotate: -1deg; }
+.a li:nth-child(10) { left: 109rem; top: 183rem; width: 35rem; rotate: 2deg; }
+.a li:nth-child(11) { left: 84rem; top: 159rem; width: 33rem; rotate: 2deg; }
+.a li:nth-child(12) { left: 70rem; top: 178rem; width: 38rem; rotate: -1deg; }
+.a li:nth-child(13) { left: 48rem; top: 151rem; width: 35rem; rotate: -2deg; }
+.a li:nth-child(14) { left: 9rem; top: 148rem; width: 38rem; rotate: -2deg; }
+.a li:nth-child(15) { left: 22rem; top: 113rem; width: 35rem; }
+.a li:nth-child(16) { left: 8rem; top: 91rem; width: 28rem; rotate: 2deg; }
+.a li:nth-child(17) { left: 26rem; top: 72rem; width: 28rem; rotate: 1deg; }
+.a li:nth-child(18) { left: 26rem; top: 46rem; width: 22rem; rotate: -2deg; }
+.a li:nth-child(19) { left: 49rem; top: 40rem; width: 35rem; rotate: -1deg; }
+.a li:nth-child(20) { left: 58rem; top: 19rem; width: 43rem; rotate: -1deg; }
+
+.b { --c: #ffee00; left: 160rem; top: 125rem; width: 170rem; height: 170rem; }
+.b::before { content: "말장난"; }
+.b li:nth-child(1) { left: 38rem; top: 38rem; width: 25rem; rotate: -1deg; }
+.b li:nth-child(2) { left: 45rem; top: 7rem; width: 44rem; rotate: -2deg; }
+.b li:nth-child(3) { left: 77rem; top: 26rem; width: 31rem; rotate: 1deg; }
+.b li:nth-child(4) { left: 110rem; top: 23rem; width: 30rem; rotate: 1deg; }
+.b li:nth-child(5) { left: 101rem; top: 50rem; width: 33rem; rotate: 2deg; }
+.b li:nth-child(6) { left: 135rem; top: 56rem; width: 25rem; rotate: 1deg; }
+.b li:nth-child(7) { left: 120rem; top: 89rem; width: 28rem; rotate: -2deg; }
+.b li:nth-child(8) { left: 124rem; top: 120rem; width: 33rem; }
+.b li:nth-child(9) { left: 91rem; top: 120rem; width: 32rem; rotate: 2deg; }
+.b li:nth-child(10) { left: 82rem; top: 139rem; width: 32rem; rotate: 1deg; }
+.b li:nth-child(11) { left: 53rem; top: 128rem; width: 28rem; rotate: -2deg; }
+.b li:nth-child(12) { left: 17rem; top: 130rem; width: 35rem; }
+.b li:nth-child(13) { left: 22rem; top: 99rem; width: 35rem; rotate: -2deg; }
+.b li:nth-child(14) { left: 3rem; top: 78rem; width: 41rem; rotate: -1deg; }
+.b li:nth-child(15) { left: 29rem; top: 58rem; width: 25rem; rotate: -2deg; }
+
+.c { --c: #00e5ff; left: 306rem; top: 140rem; width: 135rem; height: 135rem; }
+.c::before { content: "숫자와 표현"; }
+.c div:nth-child(1) { left: 76rem; top: 90rem; width: 34rem; rotate: -2deg; }
+.c div:nth-child(2) { left: 58rem; top: 112rem; width: 34rem; rotate: -2deg; }
+.c div:nth-child(3) { left: 33rem; top: 92rem; width: 33rem; rotate: 1deg; }
+.c div:nth-child(4) { left: 3rem; top: 78rem; width: 40rem; rotate: -1deg; }
+.c div:nth-child(5) { left: 2rem; top: 60rem; width: 40rem; rotate: 2deg; }
+.c div:nth-child(6) { left: 15rem; top: 22rem; width: 24rem; }
+.c div:nth-child(7) { left: 41rem; top: 20rem; width: 33rem; rotate: 1deg; }
+.c div:nth-child(8) { left: 75rem; top: 14rem; width: 36rem; rotate: 1deg; }
+.c div:nth-child(9) { left: 92rem; top: 42rem; width: 28rem; rotate: -1deg; }
+.c div:nth-child(10) { left: 98rem; top: 71rem; width: 31rem; rotate: -1deg; }
+
+.d { --c: #39ff14; left: -12rem; top: 81rem; width: 205rem; height: 205rem; }
+.d::before { content: "생활"; }
+.d li:nth-child(1) { left: 113rem; top: 149rem; width: 38rem; rotate: -2deg; }
+.d li:nth-child(2) { left: 101rem; top: 184rem; width: 44rem; rotate: 1deg; }
+.d li:nth-child(3) { left: 72rem; top: 162rem; width: 40rem; rotate: -1deg; }
+.d li:nth-child(4) { left: 36rem; top: 171rem; width: 34rem; rotate: -2deg; }
+.d li:nth-child(5) { left: 49rem; top: 140rem; width: 39rem; rotate: -1deg; }
+.d li:nth-child(6) { left: 14rem; top: 137rem; width: 33rem; rotate: -1deg; }
+.d li:nth-child(7) { left: 20rem; top: 107rem; width: 28rem; rotate: 2deg; }
+.d li:nth-child(8) { left: 15rem; top: 82rem; width: 38rem; rotate: -2deg; }
+.d li:nth-child(9) { left: 28rem; top: 57rem; width: 31rem; rotate: -2deg; }
+.d li:nth-child(10) { left: 14rem; top: 30rem; width: 39rem; rotate: 2deg; }
+.d li:nth-child(11) { left: 54rem; top: 33rem; width: 33rem; rotate: 1deg; }
+.d li:nth-child(12) { left: 77rem; top: 8rem; width: 28rem; rotate: 2deg; }
+.d li:nth-child(13) { left: 88rem; top: 29rem; width: 35rem; rotate: 1deg; }
+.d li:nth-child(14) { left: 125rem; top: 20rem; width: 39rem; rotate: -1deg; }
+.d li:nth-child(15) { left: 125rem; top: 45rem; width: 40rem; }
+.d li:nth-child(16) { left: 166rem; top: 50rem; width: 28rem; rotate: -1deg; }
+.d li:nth-child(17) { left: 153rem; top: 79rem; width: 25rem; rotate: 2deg; }
+.d li:nth-child(18) { left: 171rem; top: 102rem; width: 28rem; rotate: 1deg; }
+.d li:nth-child(19) { left: 142rem; top: 123rem; width: 31rem; }
+.d li:nth-child(20) { left: 152rem; top: 157rem; width: 36rem; }
+
+.e { --c: #00ffe1; left: 99rem; top: -5rem; width: 133rem; height: 133rem; }
+.e::before { content: "동물과 자연"; }
+.e li:nth-child(1) { left: 33rem; top: 15rem; width: 41rem; rotate: 1deg; }
+.e li:nth-child(2) { left: 76rem; top: 8rem; width: 32rem; rotate: 2deg; }
+.e li:nth-child(3) { left: 86rem; top: 28rem; width: 28rem; rotate: 1deg; }
+.e li:nth-child(4) { left: 97rem; top: 71rem; width: 34rem; }
+.e li:nth-child(5) { left: 76rem; top: 91rem; width: 40rem; rotate: 1deg; }
+.e li:nth-child(6) { left: 61rem; top: 110rem; width: 36rem; rotate: 1deg; }
+.e li:nth-child(7) { left: 40rem; top: 87rem; width: 33rem; }
+.e li:nth-child(8) { left: 2rem; top: 83rem; width: 36rem; rotate: -2deg; }
+.e li:nth-child(9) { left: 9rem; top: 54rem; width: 32rem; rotate: -2deg; }
+.e li:nth-child(10) { left: 18rem; top: 29rem; width: 40rem; rotate: -1deg; }
+
+.f { --c: #b266ff; left: 203rem; top: -14rem; width: 180rem; height: 180rem; }
+.f::before { content: "장소와 사물"; }
+.f li:nth-child(1) { left: 123rem; top: 97rem; width: 28rem; rotate: 1deg; }
+.f li:nth-child(2) { left: 125rem; top: 127rem; width: 34rem; rotate: -2deg; }
+.f li:nth-child(3) { left: 87rem; top: 129rem; width: 36rem; rotate: 1deg; }
+.f li:nth-child(4) { left: 67rem; top: 143rem; width: 33rem; rotate: -2deg; }
+.f li:nth-child(5) { left: 48rem; top: 124rem; width: 33rem; rotate: 2deg; }
+.f li:nth-child(6) { left: 20rem; top: 123rem; width: 27rem; rotate: 2deg; }
+.f li:nth-child(7) { left: 22rem; top: 100rem; width: 41rem; rotate: 2deg; }
+.f li:nth-child(8) { left: -6rem; top: 56rem; width: 40rem; rotate: -1deg; }
+.f li:nth-child(9) { left: 36rem; top: 53rem; width: 32rem; rotate: 2deg; }
+.f li:nth-child(10) { left: 31rem; top: 21rem; width: 36rem; rotate: 2deg; }
+.f li:nth-child(11) { left: 68rem; top: 37rem; width: 35rem; }
+.f li:nth-child(12) { left: 89rem; top: 17rem; width: 38rem; rotate: 2deg; }
+.f li:nth-child(13) { left: 105rem; top: 41rem; width: 33rem; rotate: 2deg; }
+.f li:nth-child(14) { left: 139rem; top: 54rem; width: 31rem; rotate: -2deg; }
+.f li:nth-child(15) { left: 119rem; top: 78rem; width: 32rem; rotate: -1deg; }
+
+.g { --c: #5b8cff; left: 418rem; top: 159rem; width: 134rem; height: 134rem; }
+.g::before { content: "기타"; }
+.g div:nth-child(1) { left: 18rem; top: 60rem; width: 27rem; rotate: -1deg; }
+.g div:nth-child(2) { left: 9rem; top: 32rem; width: 32rem; }
+.g div:nth-child(3) { left: 43rem; top: 29rem; width: 28rem; }
+.g div:nth-child(4) { left: 75rem; top: 3rem; width: 26rem; }
+.g div:nth-child(5) { left: 78rem; top: 28rem; width: 34rem; rotate: 2deg; }
+.g div:nth-child(6) { left: 82rem; top: 52rem; width: 40rem; }
+.g div:nth-child(7) { left: 85rem; top: 77rem; width: 33rem; rotate: -1deg; }
+.g div:nth-child(8) { left: 77rem; top: 104rem; width: 35rem; rotate: -2deg; }
+.g div:nth-child(9) { left: 49rem; top: 94rem; width: 27rem; rotate: -1deg; }
+.g div:nth-child(10) { left: 14rem; top: 95rem; width: 33rem; rotate: -2deg; }
